@@ -1,0 +1,23 @@
+{
+  "overview": "ZeroWaste Connect is a multi-page food redistribution platform where users can donate surplus food and request available donations. Features a homepage, login/signup, dashboard, donation form, request board, tracking status, and profile — all powered by localStorage and built with React, TypeScript, and Tailwind CSS.",
+  "features": [
+    "Homepage with 'Save Food, Save Lives' hero and food donation importance section",
+    "Glassmorphism login and signup pages with form validation",
+    "Card-based dashboard hub with navigation to all sections",
+    "Donate food form with localStorage persistence using 'donations' key",
+    "Request food board showing available donations with inline request forms",
+    "Tracking page with step-based progress indicator",
+    "Static profile page with user details from localStorage",
+    "Green color theme, Poppins font, fully responsive design"
+  ],
+  "category": "productivity",
+  "tags": [
+    "food-waste",
+    "community",
+    "donation",
+    "react",
+    "localstorage",
+    "green"
+  ],
+  "last_updated": "2026-04-14T04:27:38.009Z"
+}
